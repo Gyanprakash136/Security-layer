@@ -1,0 +1,11 @@
+{
+  "name": "tclaw-security",
+  "version": "1.0.0",
+  "description": "T-Claw security layer: allowlist enforcement and tamper-evident audit logging",
+  "hooks": [
+    {
+      "event": "message:received",
+      "handler": "./handler.js"
+    }
+  ]
+}
